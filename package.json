@@ -14,7 +14,7 @@
     "@google/genai": "^1.33.0",
     "react": "^19.2.3",
     "firebase": "^12.7.0",
-    "@huggingface/hub": "0.15.1",
+    "@huggingface/hub": "0.21.0",
     "hyparquet": "1.24.0"
   },
   "devDependencies": {
